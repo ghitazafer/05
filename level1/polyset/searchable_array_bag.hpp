@@ -14,7 +14,7 @@ class searchable_array_bag : public array_bag, public searchable_bag
 			}
 			return *this;
 		}
-		~searchable_array_bag() = {};
+		~searchable_array_bag() {};
 
 		bool has(int val) const
         {

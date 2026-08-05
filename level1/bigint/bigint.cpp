@@ -9,16 +9,12 @@ bigint& bigint::operator+=(const bigint& other)
     std::string result;
     while (i >= 0 || j >= 0 || carry)
     {
-        int x;
+        int x = 0;
         if (i >= 0)
             x = big[i] - '0';
-        else
-            x = 0;
-        int y;
+        int y = 0;
         if (j >= 0)
             y = other.big[j] - '0';
-        else
-            y = 0;
         int sum = x + y + carry;
         carry = sum / 10;
         result.push_back((sum % 10) + '0');

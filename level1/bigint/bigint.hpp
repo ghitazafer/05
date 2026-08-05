@@ -11,6 +11,15 @@ class bigint
         bigint(unsigned int n) : big(std::to_string(n)) {};
         bigint(const bigint& other) : big(other.big) {};
         bigint() : big("0") {};
+        bigint& operator=(const bigint& other)
+        {
+            if (this != &other)
+            {
+                big = other.big;
+            }
+            return *this;
+        };
+        ~bigint() {};
         std::string getBig() const {return big;};
 
         bigint& operator+=(const bigint& other);
